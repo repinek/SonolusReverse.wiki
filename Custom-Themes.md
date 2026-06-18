@@ -1,4 +1,4 @@
-Sonolus Reverse allows you to create and import custom color themes for Sonolus.
+Sonolus Reverse allows you to create and import custom themes.
 
 ## How it works 
 
